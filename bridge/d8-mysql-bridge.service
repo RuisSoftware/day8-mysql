@@ -1,0 +1,16 @@
+[Unit]
+Description=Day8 d8-mysql MariaDB HTTP Bridge
+After=network.target mariadb.service
+
+[Service]
+Type=simple
+EnvironmentFile=/etc/day8/d8-mysql-bridge.env
+ExecStart=/usr/bin/python3 /opt/day8-mysql/bridge/d8_mysql_bridge.py
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+
+[Install]
+WantedBy=multi-user.target
