@@ -1,4 +1,4 @@
-config.lua
+resources/d8-mysql/config.lua
 __pycache__/
 *.pyc
 .env

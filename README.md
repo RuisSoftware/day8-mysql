@@ -47,5 +47,5 @@ end)
    ```cfg
    day8_httpAllow "127.0.0.1, day8.steelhullstudio.nl"
    ```
-3. Set `Config.Endpoint` and `Config.Token` in `resources/[d8]/d8-mysql/config.lua` (never commit tokens to git).
+3. Set `Config.Endpoint` and `Config.Token` in `resources/d8-mysql/config.lua` (never commit tokens to git).
 4. Add `ensure d8-mysql` to `resources/resources.cfg` before ORP or other resources that depend on it.
