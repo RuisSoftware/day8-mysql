@@ -1,6 +1,6 @@
 # d8-mysql
 
-Standalone asynchronous MariaDB / MySQL database resource for Day8 — modeled after FiveM's `oxmysql`.
+Standalone asynchronous MariaDB / MySQL database resource for Day8.
 Keeps **Day8Core** 100% database-agnostic and separate from **ORP** or any other framework.
 
 ## Usage in any resource (ORP, custom jobs, etc.)
